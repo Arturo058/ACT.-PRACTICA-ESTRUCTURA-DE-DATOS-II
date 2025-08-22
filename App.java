@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class App {
     
-    /*public static void main(String[] args) throws Exception {
+    public static void main(String[] args) throws Exception {
 
         // array (arreglo) - Estructura indexada de tamaño fijo
         // ejercicio de calificaciones 
@@ -27,7 +27,7 @@ public class App {
         System.out.println("El promedio es " + promedio);
 
         sc.close(); // buena práctica cerrar el scanner
-    }  */
+    }  
 
 public class ListaNombres {
     public static void main(String[] args) {
