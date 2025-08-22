@@ -1,29 +1,30 @@
 import java.util.Scanner;
 
 public class App {
+    
     public static void main(String[] args) throws Exception {
 
-        // Array (Arreglo) - Estructura indexada de tamaño fijo
-        // Ejercicio de calificaciones
-
-        //Declaramos un arreglo de 5 calificaciones
-        double[] calificaciones = new double[5];
-        Scanner sc = new Scanner(System.in);
+        // array (arreglo) - Estructura indexada de tamaño fijo
+        // ejercicio de calificaciones 
+ 
+        // declaramos un arreglo de 5 calificaciones 
+        double[] calificaciones = new double[5]; // todo lo que tenga corchetes es una lista o un arreglo 
+        Scanner sc = new Scanner(System.in); 
         double suma = 0;
 
-        //Pedimos al usuario ingresas 5 calificaciones
-        for (int i = 0; i < calificaciones.length; i++){
-            System.out.println("Ingresa la calificación " + (i + 1) + ": ");
-            calificaciones [i] = sc.nextDouble(); // Guardamos las calificaciones
-            suma += calificaciones[i]; // Sumamos para calcular promedio después
+        // pedimos al usuario agregar 5 calificaciones 
+        for (int i = 0; i < calificaciones.length; i++) {
+            System.out.print("Ingresa la calificacion: " + (i + 1) + ": ");
+            calificaciones[i] = sc.nextDouble(); // guardas calificaciones 
+            suma += calificaciones[i]; // sumamos para calcular el promedio después 
         }
 
-        //Calculamos el promedio
+        // calculamos promedio
         double promedio = suma / calificaciones.length;
 
-        //Mostrar el resultado
-        System.out.println("El promedio es: " + promedio);
-        
-        sc.close(); // ← Esta es la única corrección
-    }
+        // demostrar el resultado 
+        System.out.println("El promedio es " + promedio);
+
+        sc.close(); // buena práctica cerrar el scanner
+    } 
 }
